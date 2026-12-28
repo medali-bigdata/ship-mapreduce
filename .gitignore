@@ -1,0 +1,15 @@
+# Build output
+target/
+*.class
+*.jar
+
+# Logs and local files
+*.log
+.DS_Store
+
+# Editors / AI tooling
+.vscode/
+.idea/
+.claude/
+.codex
+.agents/
